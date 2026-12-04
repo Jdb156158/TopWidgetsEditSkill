@@ -1,0 +1,4 @@
+interface:
+  display_name: "TOP WIDGETS⁺ 小组件编辑器"
+  short_description: "按参考图制作可编辑的小组件，绑定动态数据并复查保存后的实际画布"
+  default_prompt: "使用 $top-widgets-editor 在 TOP WIDGETS⁺ 按参考图制作小组件，绑定动态数据，保存草稿并给我看网页实拍。"
