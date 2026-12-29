@@ -52,6 +52,7 @@ python3 "${CODEX_HOME:-$HOME/.codex}/skills/top-widgets-editor/scripts/sync_skil
 ## 3. 绑定数据和点击区域
 
 - 从「动态数据」或图层的绑定入口选实际字段、格式与单位。选择天气、时间或其他来源后，回查绑定名称和画布数值。对用户必需的字段，先确认编辑器确实提供该数据源。
+- 制作或修改待办清单时，默认绑定[官方 TodoList](references/editor-operations.md#待办清单)。每行的事项名、勾号状态和完成动作使用同一序号，不用编辑页文本输入框或自定义变量模拟待办。按[待办验收](references/verification.md#待办验收)逐行复查。
 - 显示「本月剩余天数」时，按[公历双图层算法](references/editor-operations.md#本月剩余天数)计算不含今天的整天数。编辑器的「时间进度 → 本月剩余」曾在平年和闰年 2 月 1 日都显示 30 天。交付前按[月末与跨年验收](references/verification.md#月末与跨年验收)核对实际画布。
 - 适合独立替换的照片位可绑定原生[照片选择](references/editor-operations.md#可替换照片)。效果图或用户明确指明是照片位时，优先用这项动态绑定，让用户在手机编辑页换图，并保留符合参考图的默认照片。
 - 每个条形、纵向和环形进度都用原生进度层绑定含义对应的动态数据。按实际量程设置最大值。[刻度盘、点阵和分段进度](references/editor-operations.md#特殊形状进度)也要由真实数据驱动，禁止用静态图或固定指针模拟当前值。
